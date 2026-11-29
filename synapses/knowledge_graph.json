@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Hammervatnet:",
-        "lake Levanger",
         "Matteo",
         "Matteo Aicardi",
         "Won",
@@ -99,10 +97,11 @@
         "François",
         "François Durand",
         "Lloyds",
-        "Act 1998:"
+        "Act 1998:",
+        "Wcmi-fm:",
+        "active rock–formatted"
     ],
     "edges": [
-        "Was <==[member]==> the populist",
         "Kétou, <==[benin:]==> Kétou Yoruba",
         "True <==[that:]==> True That",
         "Was <==[self-released]==> August 2014,",
@@ -251,6 +250,7 @@
         "Kevin <==[quiambao:]==> Karl Kevin",
         "Libya <==[shield]==> Force: The",
         "François <==[santoni:]==> François Durand",
-        "Lloyds <==[tsb]==> Act 1998:"
+        "Lloyds <==[tsb]==> Act 1998:",
+        "Wcmi-fm: <==[wcmi-fm]==> active rock–formatted"
     ]
 }
