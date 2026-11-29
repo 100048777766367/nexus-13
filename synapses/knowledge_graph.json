@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Won",
-        "world title",
         "Appias",
         "Appias nero,",
         "occurs from",
@@ -99,10 +97,11 @@
         "Wcmi-fm:",
         "active rock–formatted",
         "Killenworth:",
-        "historic mansion"
+        "historic mansion",
+        "List",
+        "limestone: This"
     ],
     "edges": [
-        "True <==[that:]==> True That",
         "Was <==[self-released]==> August 2014,",
         "Gargas, <==[vaucluse:]==> Gargas commune",
         "The <==[dream]==> Andalusia: The",
@@ -251,6 +250,7 @@
         "François <==[santoni:]==> François Durand",
         "Lloyds <==[tsb]==> Act 1998:",
         "Wcmi-fm: <==[wcmi-fm]==> active rock–formatted",
-        "Killenworth: <==[killenworth]==> historic mansion"
+        "Killenworth: <==[killenworth]==> historic mansion",
+        "List <==[types]==> limestone: This"
     ]
 }
