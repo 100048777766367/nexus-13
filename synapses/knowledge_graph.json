@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Matteo",
-        "Matteo Aicardi",
         "Won",
         "world title",
         "Appias",
@@ -99,10 +97,11 @@
         "Lloyds",
         "Act 1998:",
         "Wcmi-fm:",
-        "active rock–formatted"
+        "active rock–formatted",
+        "Killenworth:",
+        "historic mansion"
     ],
     "edges": [
-        "Kétou, <==[benin:]==> Kétou Yoruba",
         "True <==[that:]==> True That",
         "Was <==[self-released]==> August 2014,",
         "Gargas, <==[vaucluse:]==> Gargas commune",
@@ -251,6 +250,7 @@
         "Libya <==[shield]==> Force: The",
         "François <==[santoni:]==> François Durand",
         "Lloyds <==[tsb]==> Act 1998:",
-        "Wcmi-fm: <==[wcmi-fm]==> active rock–formatted"
+        "Wcmi-fm: <==[wcmi-fm]==> active rock–formatted",
+        "Killenworth: <==[killenworth]==> historic mansion"
     ]
 }
