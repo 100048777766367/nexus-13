@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Appias",
-        "Appias nero,",
         "occurs from",
         "Thuli–manyange",
         "Thuli–Manyange (Elliot)",
@@ -99,10 +97,11 @@
         "Killenworth:",
         "historic mansion",
         "List",
-        "limestone: This"
+        "limestone: This",
+        "Bernhard",
+        "Bernhard Kotynski"
     ],
     "edges": [
-        "Was <==[self-released]==> August 2014,",
         "Gargas, <==[vaucluse:]==> Gargas commune",
         "The <==[dream]==> Andalusia: The",
         "Joanna <==[bolme:]==> Joanna Bolme",
@@ -251,6 +250,7 @@
         "Lloyds <==[tsb]==> Act 1998:",
         "Wcmi-fm: <==[wcmi-fm]==> active rock–formatted",
         "Killenworth: <==[killenworth]==> historic mansion",
-        "List <==[types]==> limestone: This"
+        "List <==[types]==> limestone: This",
+        "Bernhard <==[kotynski:]==> Bernhard Kotynski"
     ]
 }
