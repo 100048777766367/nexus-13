@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Thuli–Manyange (Elliot)",
-        "Tukojirao",
         "III: Maharajadhiraj",
         "Dobrujan",
         "Dobrujan Arabs",
@@ -99,10 +97,11 @@
         "Bernhard",
         "Bernhard Kotynski",
         "Thomas",
-        "Thomas Weeding"
+        "Thomas Weeding",
+        "Cancer",
+        "(journal): Cancer"
     ],
     "edges": [
-        "The <==[dream]==> Andalusia: The",
         "Joanna <==[bolme:]==> Joanna Bolme",
         "Storia <==[del]==> fornaretto Venezia:",
         "Bande <==[utkala]==> Janani: Bandē",
@@ -251,6 +250,7 @@
         "Killenworth: <==[killenworth]==> historic mansion",
         "List <==[types]==> limestone: This",
         "Bernhard <==[kotynski:]==> Bernhard Kotynski",
-        "Thomas <==[baggallay:]==> Thomas Weeding"
+        "Thomas <==[baggallay:]==> Thomas Weeding",
+        "Cancer <==[research]==> (journal): Cancer"
     ]
 }
