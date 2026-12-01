@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "occurs from",
-        "Thuli–manyange",
         "Thuli–Manyange (Elliot)",
         "Tukojirao",
         "III: Maharajadhiraj",
@@ -99,10 +97,11 @@
         "List",
         "limestone: This",
         "Bernhard",
-        "Bernhard Kotynski"
+        "Bernhard Kotynski",
+        "Thomas",
+        "Thomas Weeding"
     ],
     "edges": [
-        "Gargas, <==[vaucluse:]==> Gargas commune",
         "The <==[dream]==> Andalusia: The",
         "Joanna <==[bolme:]==> Joanna Bolme",
         "Storia <==[del]==> fornaretto Venezia:",
@@ -251,6 +250,7 @@
         "Wcmi-fm: <==[wcmi-fm]==> active rock–formatted",
         "Killenworth: <==[killenworth]==> historic mansion",
         "List <==[types]==> limestone: This",
-        "Bernhard <==[kotynski:]==> Bernhard Kotynski"
+        "Bernhard <==[kotynski:]==> Bernhard Kotynski",
+        "Thomas <==[baggallay:]==> Thomas Weeding"
     ]
 }
