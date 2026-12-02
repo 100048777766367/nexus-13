@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "III: Maharajadhiraj",
-        "Dobrujan",
-        "Dobrujan Arabs",
         "They",
         "Dobruja",
         "Shlomo",
@@ -99,11 +96,12 @@
         "Thomas",
         "Thomas Weeding",
         "Cancer",
-        "(journal): Cancer"
+        "(journal): Cancer",
+        "The",
+        "relations: Bilateral",
+        "embassy Kingston,"
     ],
     "edges": [
-        "Joanna <==[bolme:]==> Joanna Bolme",
-        "Storia <==[del]==> fornaretto Venezia:",
         "Bande <==[utkala]==> Janani: Bandē",
         "Odisha <==[became]==> the first",
         "Zamek <==[bierzgłowski:]==> Zamek Bierzgłowski",
@@ -251,6 +249,8 @@
         "List <==[types]==> limestone: This",
         "Bernhard <==[kotynski:]==> Bernhard Kotynski",
         "Thomas <==[baggallay:]==> Thomas Weeding",
-        "Cancer <==[research]==> (journal): Cancer"
+        "Cancer <==[research]==> (journal): Cancer",
+        "The <==[bahamas–spain]==> relations: Bilateral",
+        "The <==[spanish]==> embassy Kingston,"
     ]
 }
