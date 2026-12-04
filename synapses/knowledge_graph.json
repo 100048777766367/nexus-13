@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Grand Rabbi",
-        "South",
-        "China: South",
-        "Guioa",
         "Guioa semiglauca,",
         "Justin",
         "Justin Mathieu",
@@ -99,11 +95,13 @@
         "Birchard",
         "Library Sandusky",
         "Edisto",
-        "Presbyterian Church:"
+        "Presbyterian Church:",
+        "Nebtuwi:",
+        "ancient Egyptian",
+        "Her",
+        "translates \"the"
     ],
     "edges": [
-        "Zamek <==[bierzgłowski:]==> Zamek Bierzgłowski",
-        "Christchurch <==[and]==> Lymington: Christchurch",
         "Elisabeth <==[brooks:]==> Elisabeth Brooks",
         "She <==[probably]==> best remembered",
         "Trần <==[hiếu:]==> NSND Trần",
@@ -251,6 +249,8 @@
         "The <==[bahamas–spain]==> relations: Bilateral",
         "The <==[spanish]==> embassy Kingston,",
         "Birchard <==[public]==> Library Sandusky",
-        "Edisto <==[island]==> Presbyterian Church:"
+        "Edisto <==[island]==> Presbyterian Church:",
+        "Nebtuwi: <==[nebtuwi]==> ancient Egyptian",
+        "Her <==[name]==> translates \"the"
     ]
 }
