@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Shlomo",
-        "Shlomo Goldman,",
         "Grand Rabbi",
         "South",
         "China: South",
@@ -99,10 +97,11 @@
         "relations: Bilateral",
         "embassy Kingston,",
         "Birchard",
-        "Library Sandusky"
+        "Library Sandusky",
+        "Edisto",
+        "Presbyterian Church:"
     ],
     "edges": [
-        "Odisha <==[became]==> the first",
         "Zamek <==[bierzgłowski:]==> Zamek Bierzgłowski",
         "Christchurch <==[and]==> Lymington: Christchurch",
         "Elisabeth <==[brooks:]==> Elisabeth Brooks",
@@ -251,6 +250,7 @@
         "Cancer <==[research]==> (journal): Cancer",
         "The <==[bahamas–spain]==> relations: Bilateral",
         "The <==[spanish]==> embassy Kingston,",
-        "Birchard <==[public]==> Library Sandusky"
+        "Birchard <==[public]==> Library Sandusky",
+        "Edisto <==[island]==> Presbyterian Church:"
     ]
 }
