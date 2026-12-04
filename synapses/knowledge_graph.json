@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "They",
-        "Dobruja",
         "Shlomo",
         "Shlomo Goldman,",
         "Grand Rabbi",
@@ -99,10 +97,11 @@
         "(journal): Cancer",
         "The",
         "relations: Bilateral",
-        "embassy Kingston,"
+        "embassy Kingston,",
+        "Birchard",
+        "Library Sandusky"
     ],
     "edges": [
-        "Bande <==[utkala]==> Janani: Bandē",
         "Odisha <==[became]==> the first",
         "Zamek <==[bierzgłowski:]==> Zamek Bierzgłowski",
         "Christchurch <==[and]==> Lymington: Christchurch",
@@ -251,6 +250,7 @@
         "Thomas <==[baggallay:]==> Thomas Weeding",
         "Cancer <==[research]==> (journal): Cancer",
         "The <==[bahamas–spain]==> relations: Bilateral",
-        "The <==[spanish]==> embassy Kingston,"
+        "The <==[spanish]==> embassy Kingston,",
+        "Birchard <==[public]==> Library Sandusky"
     ]
 }
