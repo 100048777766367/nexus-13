@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Guioa semiglauca,",
-        "Justin",
         "Justin Mathieu",
         "Martin",
         "Martin Mølster",
@@ -99,10 +97,11 @@
         "Nebtuwi:",
         "ancient Egyptian",
         "Her",
-        "translates \"the"
+        "translates \"the",
+        "Investigations",
+        "failures during"
     ],
     "edges": [
-        "Elisabeth <==[brooks:]==> Elisabeth Brooks",
         "She <==[probably]==> best remembered",
         "Trần <==[hiếu:]==> NSND Trần",
         "With <==[the]==> late Quý",
@@ -251,6 +250,7 @@
         "Birchard <==[public]==> Library Sandusky",
         "Edisto <==[island]==> Presbyterian Church:",
         "Nebtuwi: <==[nebtuwi]==> ancient Egyptian",
-        "Her <==[name]==> translates \"the"
+        "Her <==[name]==> translates \"the",
+        "Investigations <==[levee]==> failures during"
     ]
 }
