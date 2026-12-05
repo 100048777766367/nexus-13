@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Justin Mathieu",
-        "Martin",
         "Martin Mølster",
         "Hornnes",
         "Hornnes village",
@@ -99,10 +97,11 @@
         "Her",
         "translates \"the",
         "Investigations",
-        "failures during"
+        "failures during",
+        "Bestune",
+        "The Bestune"
     ],
     "edges": [
-        "She <==[probably]==> best remembered",
         "Trần <==[hiếu:]==> NSND Trần",
         "With <==[the]==> late Quý",
         "Emma <==[reyes]==> (gymnast): Emma",
@@ -251,6 +250,7 @@
         "Edisto <==[island]==> Presbyterian Church:",
         "Nebtuwi: <==[nebtuwi]==> ancient Egyptian",
         "Her <==[name]==> translates \"the",
-        "Investigations <==[levee]==> failures during"
+        "Investigations <==[levee]==> failures during",
+        "Bestune <==[pony:]==> The Bestune"
     ]
 }
