@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Martin Mølster",
-        "Hornnes",
-        "Hornnes village",
-        "located within",
         "Pygarctia",
         "Pygarctia abdominalis,",
         "Vandzene:",
@@ -99,11 +95,13 @@
         "Investigations",
         "failures during",
         "Bestune",
-        "The Bestune"
+        "The Bestune",
+        "Kato",
+        "metro station:",
+        "Opened",
+        "Hellenic"
     ],
     "edges": [
-        "Trần <==[hiếu:]==> NSND Trần",
-        "With <==[the]==> late Quý",
         "Emma <==[reyes]==> (gymnast): Emma",
         "Wedgemere <==[historic]==> District: The",
         "Kamionna, <==[węgrów]==> County: Kamionna",
@@ -251,6 +249,8 @@
         "Nebtuwi: <==[nebtuwi]==> ancient Egyptian",
         "Her <==[name]==> translates \"the",
         "Investigations <==[levee]==> failures during",
-        "Bestune <==[pony:]==> The Bestune"
+        "Bestune <==[pony:]==> The Bestune",
+        "Kato <==[patisia]==> metro station:",
+        "Opened <==[the]==> Hellenic"
     ]
 }
