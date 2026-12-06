@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "elevatio",
-        "Vulvar",
         "neoplasia: Vulvar",
         "Archaeology",
         "Archaeology educational",
@@ -99,10 +97,11 @@
         "Ohio",
         "Route 287:",
         "Km)",
-        "state highway"
+        "state highway",
+        "American",
+        "who has"
     ],
     "edges": [
-        "Kamionna, <==[węgrów]==> County: Kamionna",
         "Kber: <==[kber]==> radio station",
         "Licensed <==[ogden,]==> Utah, United",
         "Rock <==[candy]==> (album): Rock",
@@ -251,6 +250,7 @@
         "Kato <==[patisia]==> metro station:",
         "Opened <==[the]==> Hellenic",
         "Ohio <==[state]==> Route 287:",
-        "Km) <==[east–west]==> state highway"
+        "Km) <==[east–west]==> state highway",
+        "American <==[sociologist,]==> who has"
     ]
 }
