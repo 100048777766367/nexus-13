@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Pygarctia",
-        "Pygarctia abdominalis,",
-        "Vandzene:",
-        "village Vandzene",
         "elevatio",
         "Vulvar",
         "neoplasia: Vulvar",
@@ -99,11 +95,13 @@
         "Kato",
         "metro station:",
         "Opened",
-        "Hellenic"
+        "Hellenic",
+        "Ohio",
+        "Route 287:",
+        "Km)",
+        "state highway"
     ],
     "edges": [
-        "Emma <==[reyes]==> (gymnast): Emma",
-        "Wedgemere <==[historic]==> District: The",
         "Kamionna, <==[węgrów]==> County: Kamionna",
         "Kber: <==[kber]==> radio station",
         "Licensed <==[ogden,]==> Utah, United",
@@ -251,6 +249,8 @@
         "Investigations <==[levee]==> failures during",
         "Bestune <==[pony:]==> The Bestune",
         "Kato <==[patisia]==> metro station:",
-        "Opened <==[the]==> Hellenic"
+        "Opened <==[the]==> Hellenic",
+        "Ohio <==[state]==> Route 287:",
+        "Km) <==[east–west]==> state highway"
     ]
 }

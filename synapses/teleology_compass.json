@@ -1,19 +1,19 @@
 {
-    "dharmadhatu_score_13d": 0.8828,
+    "dharmadhatu_score_13d": 0.882,
     "realms": {
-        "Hell (\u0110\u1ecba ng\u1ee5c)": 0.9208,
-        "Ghost (Ng\u1ea1 qu\u1ef7)": 0.9145,
-        "Animal (S\u00fac sinh)": 0.9081,
-        "Asura (A-tu-la)": 0.9018,
-        "Human (Nh\u00e2n)": 0.8955,
-        "Heaven (Thi\u00ean)": 0.8891,
-        "Sravaka (Thanh v\u0103n)": 0.8828,
-        "Pratyeka (Duy\u00ean gi\u00e1c)": 0.8764,
-        "Bodhisattva (B\u1ed3 t\u00e1t)": 0.8701,
-        "Buddha (Ph\u1eadt)": 0.8638,
-        "Sunyata (T\u00e1nh Kh\u00f4ng)": 0.8574,
-        "Animitta (V\u00f4 T\u01b0\u1edbng)": 0.8511,
-        "Apranihita (V\u00f4 Nguy\u1ec7n)": 0.8448
+        "Hell (\u0110\u1ecba ng\u1ee5c)": 0.9203,
+        "Ghost (Ng\u1ea1 qu\u1ef7)": 0.9139,
+        "Animal (S\u00fac sinh)": 0.9075,
+        "Asura (A-tu-la)": 0.9012,
+        "Human (Nh\u00e2n)": 0.8948,
+        "Heaven (Thi\u00ean)": 0.8884,
+        "Sravaka (Thanh v\u0103n)": 0.882,
+        "Pratyeka (Duy\u00ean gi\u00e1c)": 0.8757,
+        "Bodhisattva (B\u1ed3 t\u00e1t)": 0.8693,
+        "Buddha (Ph\u1eadt)": 0.8629,
+        "Sunyata (T\u00e1nh Kh\u00f4ng)": 0.8565,
+        "Animitta (V\u00f4 T\u01b0\u1edbng)": 0.8502,
+        "Apranihita (V\u00f4 Nguy\u1ec7n)": 0.8438
     },
     "veto": false
 }
