@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Archaeology educational",
-        "Works",
-        "people archaeology",
         "Saint-thomas-la-garde:",
         "commune the",
         "Ken",
@@ -99,11 +96,12 @@
         "American",
         "who has",
         "Madame",
-        "(1954 film):"
+        "(1954 film):",
+        "Fiskars,",
+        "Fiskars village",
+        "the site"
     ],
     "edges": [
-        "Licensed <==[ogden,]==> Utah, United",
-        "Rock <==[candy]==> (album): Rock",
         "Was <==[released]==> Octo",
         "Groot: <==[groot]==> American series",
         "Tsodilo: <==[the]==> Tsodilo Hills",
@@ -251,6 +249,8 @@
         "Ohio <==[state]==> Route 287:",
         "Km) <==[east–west]==> state highway",
         "American <==[sociologist,]==> who has",
-        "Madame <==[barry]==> (1954 film):"
+        "Madame <==[barry]==> (1954 film):",
+        "Fiskars, <==[finland:]==> Fiskars village",
+        "The <==[village]==> the site"
     ]
 }
