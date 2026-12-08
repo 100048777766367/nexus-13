@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Ken",
-        "Kenneth (Ken)",
         "Hodges",
         "judge the",
         "Also",
@@ -99,10 +97,11 @@
         "Fiskars village",
         "the site",
         "Plestiodon",
-        "Plestiodon copei,"
+        "Plestiodon copei,",
+        "Two-level",
+        "Two-level utilitarianism"
     ],
     "edges": [
-        "Groot: <==[groot]==> American series",
         "Tsodilo: <==[the]==> Tsodilo Hills",
         "The <==[rounders]==> (TV series):",
         "Cope <==[street:]==> Cope Street",
@@ -251,6 +250,7 @@
         "Madame <==[barry]==> (1954 film):",
         "Fiskars, <==[finland:]==> Fiskars village",
         "The <==[village]==> the site",
-        "Plestiodon <==[copei:]==> Plestiodon copei,"
+        "Plestiodon <==[copei:]==> Plestiodon copei,",
+        "Two-level <==[utilitarianism:]==> Two-level utilitarianism"
     ]
 }
