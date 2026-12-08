@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Saint-thomas-la-garde:",
-        "commune the",
         "Ken",
         "Kenneth (Ken)",
         "Hodges",
@@ -99,10 +97,11 @@
         "(1954 film):",
         "Fiskars,",
         "Fiskars village",
-        "the site"
+        "the site",
+        "Plestiodon",
+        "Plestiodon copei,"
     ],
     "edges": [
-        "Was <==[released]==> Octo",
         "Groot: <==[groot]==> American series",
         "Tsodilo: <==[the]==> Tsodilo Hills",
         "The <==[rounders]==> (TV series):",
@@ -251,6 +250,7 @@
         "American <==[sociologist,]==> who has",
         "Madame <==[barry]==> (1954 film):",
         "Fiskars, <==[finland:]==> Fiskars village",
-        "The <==[village]==> the site"
+        "The <==[village]==> the site",
+        "Plestiodon <==[copei:]==> Plestiodon copei,"
     ]
 }
