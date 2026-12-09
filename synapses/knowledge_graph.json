@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Hodges",
-        "judge the",
-        "Also",
-        "Dougherty County",
         "Hong",
         "Hong Soo-hwan",
         "Nora",
@@ -99,11 +95,13 @@
         "Plestiodon",
         "Plestiodon copei,",
         "Two-level",
-        "Two-level utilitarianism"
+        "Two-level utilitarianism",
+        "Znf703:",
+        "gene which",
+        "Znf703",
+        "within the"
     ],
     "edges": [
-        "Tsodilo: <==[the]==> Tsodilo Hills",
-        "The <==[rounders]==> (TV series):",
         "Cope <==[street:]==> Cope Street",
         "1901 <==[notre]==> Dame football",
         "Elizabeth <==[esteve-coll:]==> Dame Elizabeth",
@@ -251,6 +249,8 @@
         "Fiskars, <==[finland:]==> Fiskars village",
         "The <==[village]==> the site",
         "Plestiodon <==[copei:]==> Plestiodon copei,",
-        "Two-level <==[utilitarianism:]==> Two-level utilitarianism"
+        "Two-level <==[utilitarianism:]==> Two-level utilitarianism",
+        "Znf703: <==[znf703]==> gene which",
+        "Znf703 <==[contained]==> within the"
     ]
 }
