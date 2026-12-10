@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Hong",
-        "Hong Soo-hwan",
         "Nora",
         "Nora O’Connor",
         "Though",
@@ -99,10 +97,11 @@
         "Znf703:",
         "gene which",
         "Znf703",
-        "within the"
+        "within the",
+        "Frederick",
+        "Frederick Carder"
     ],
     "edges": [
-        "Cope <==[street:]==> Cope Street",
         "1901 <==[notre]==> Dame football",
         "Elizabeth <==[esteve-coll:]==> Dame Elizabeth",
         "The <==[prince's]==> Head: The",
@@ -251,6 +250,7 @@
         "Plestiodon <==[copei:]==> Plestiodon copei,",
         "Two-level <==[utilitarianism:]==> Two-level utilitarianism",
         "Znf703: <==[znf703]==> gene which",
-        "Znf703 <==[contained]==> within the"
+        "Znf703 <==[contained]==> within the",
+        "Frederick <==[carder:]==> Frederick Carder"
     ]
 }
