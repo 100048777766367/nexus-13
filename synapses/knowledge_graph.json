@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Nora",
-        "Nora O’Connor",
-        "Though",
-        "known for",
         "Silver",
         "(band): Silver",
         "Ciudad",
@@ -99,11 +95,13 @@
         "Znf703",
         "within the",
         "Frederick",
-        "Frederick Carder"
+        "Frederick Carder",
+        "Eddie",
+        "Diamond John",
+        "Was",
+        "home fiel"
     ],
     "edges": [
-        "1901 <==[notre]==> Dame football",
-        "Elizabeth <==[esteve-coll:]==> Dame Elizabeth",
         "The <==[prince's]==> Head: The",
         "Cathedral <==[lakes:]==> The Cathedral",
         "The <==[lakes]==> are situated",
@@ -251,6 +249,8 @@
         "Two-level <==[utilitarianism:]==> Two-level utilitarianism",
         "Znf703: <==[znf703]==> gene which",
         "Znf703 <==[contained]==> within the",
-        "Frederick <==[carder:]==> Frederick Carder"
+        "Frederick <==[carder:]==> Frederick Carder",
+        "Eddie <==[pellagrini]==> Diamond John",
+        "Was <==[the]==> home fiel"
     ]
 }
