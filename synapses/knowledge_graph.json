@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Silver",
-        "(band): Silver",
         "Ciudad",
         "Ciudad Nezahualcóyotl,",
         "Tucker's",
@@ -99,10 +97,11 @@
         "Eddie",
         "Diamond John",
         "Was",
-        "home fiel"
+        "home fiel",
+        "Santa",
+        "(district São"
     ],
     "edges": [
-        "The <==[prince's]==> Head: The",
         "Cathedral <==[lakes:]==> The Cathedral",
         "The <==[lakes]==> are situated",
         "German <==[konovalov:]==> German Ivanovich",
@@ -251,6 +250,7 @@
         "Znf703 <==[contained]==> within the",
         "Frederick <==[carder:]==> Frederick Carder",
         "Eddie <==[pellagrini]==> Diamond John",
-        "Was <==[the]==> home fiel"
+        "Was <==[the]==> home fiel",
+        "Santa <==[cecília]==> (district São"
     ]
 }
