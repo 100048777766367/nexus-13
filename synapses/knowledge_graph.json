@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Ciudad",
-        "Ciudad Nezahualcóyotl,",
         "Tucker's",
         "Bermuda: Tucker's",
         "George's",
@@ -99,10 +97,11 @@
         "Was",
         "home fiel",
         "Santa",
-        "(district São"
+        "(district São",
+        "Newmarket",
+        "Raid Shelter:"
     ],
     "edges": [
-        "Cathedral <==[lakes:]==> The Cathedral",
         "The <==[lakes]==> are situated",
         "German <==[konovalov:]==> German Ivanovich",
         "Nannodiplax: <==[nannodiplax]==> genus dragonflies",
@@ -251,6 +250,7 @@
         "Frederick <==[carder:]==> Frederick Carder",
         "Eddie <==[pellagrini]==> Diamond John",
         "Was <==[the]==> home fiel",
-        "Santa <==[cecília]==> (district São"
+        "Santa <==[cecília]==> (district São",
+        "Newmarket <==[air]==> Raid Shelter:"
     ]
 }
