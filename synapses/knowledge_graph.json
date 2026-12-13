@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "part",
-        "Rimplas:",
         "Terminalia",
         "Terminalia archipelagi",
         "Beautiful",
@@ -99,10 +97,11 @@
         "Adelina",
         "Adelina Fominykh",
         "She",
-        "member the"
+        "member the",
+        "Elizabeth",
+        "Elizabeth Ann"
     ],
     "edges": [
-        "Nannodiplax: <==[nannodiplax]==> genus dragonflies",
         "There <==[only]==> one known",
         "Jabbertalky: <==[jabbertalky]==> 1981 video",
         "Peregrine <==[cust]==> (1723–1785): Peregrine",
@@ -251,6 +250,7 @@
         "Santa <==[cecília]==> (district São",
         "Newmarket <==[air]==> Raid Shelter:",
         "Adelina <==[fominykh:]==> Adelina Fominykh",
-        "She <==[was]==> member the"
+        "She <==[was]==> member the",
+        "Elizabeth <==[wicken:]==> Elizabeth Ann"
     ]
 }
