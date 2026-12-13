@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Tucker's",
-        "Bermuda: Tucker's",
-        "George's",
-        "Bermuda the",
         "part",
         "Rimplas:",
         "Terminalia",
@@ -99,11 +95,13 @@
         "Santa",
         "(district São",
         "Newmarket",
-        "Raid Shelter:"
+        "Raid Shelter:",
+        "Adelina",
+        "Adelina Fominykh",
+        "She",
+        "member the"
     ],
     "edges": [
-        "The <==[lakes]==> are situated",
-        "German <==[konovalov:]==> German Ivanovich",
         "Nannodiplax: <==[nannodiplax]==> genus dragonflies",
         "There <==[only]==> one known",
         "Jabbertalky: <==[jabbertalky]==> 1981 video",
@@ -251,6 +249,8 @@
         "Eddie <==[pellagrini]==> Diamond John",
         "Was <==[the]==> home fiel",
         "Santa <==[cecília]==> (district São",
-        "Newmarket <==[air]==> Raid Shelter:"
+        "Newmarket <==[air]==> Raid Shelter:",
+        "Adelina <==[fominykh:]==> Adelina Fominykh",
+        "She <==[was]==> member the"
     ]
 }
