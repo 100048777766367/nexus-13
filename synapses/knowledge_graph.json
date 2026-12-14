@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Terminalia",
-        "Terminalia archipelagi",
         "Beautiful",
         "(Andain song):",
         "First",
@@ -99,10 +97,11 @@
         "She",
         "member the",
         "Elizabeth",
-        "Elizabeth Ann"
+        "Elizabeth Ann",
+        "Cochineal:",
+        "cochineal scale"
     ],
     "edges": [
-        "There <==[only]==> one known",
         "Jabbertalky: <==[jabbertalky]==> 1981 video",
         "Peregrine <==[cust]==> (1723–1785): Peregrine",
         "Was <==[also]==> Deputy Chairman",
@@ -251,6 +250,7 @@
         "Newmarket <==[air]==> Raid Shelter:",
         "Adelina <==[fominykh:]==> Adelina Fominykh",
         "She <==[was]==> member the",
-        "Elizabeth <==[wicken:]==> Elizabeth Ann"
+        "Elizabeth <==[wicken:]==> Elizabeth Ann",
+        "Cochineal: <==[the]==> cochineal scale"
     ]
 }
