@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Beautiful",
-        "(Andain song):",
         "First",
         "Tiësto's compilation",
         "United",
@@ -99,10 +97,11 @@
         "Elizabeth",
         "Elizabeth Ann",
         "Cochineal:",
-        "cochineal scale"
+        "cochineal scale",
+        "Longcheng,",
+        "Longcheng, also"
     ],
     "edges": [
-        "Jabbertalky: <==[jabbertalky]==> 1981 video",
         "Peregrine <==[cust]==> (1723–1785): Peregrine",
         "Was <==[also]==> Deputy Chairman",
         "Oppo <==[r9:]==> OPPO Android",
@@ -251,6 +250,7 @@
         "Adelina <==[fominykh:]==> Adelina Fominykh",
         "She <==[was]==> member the",
         "Elizabeth <==[wicken:]==> Elizabeth Ann",
-        "Cochineal: <==[the]==> cochineal scale"
+        "Cochineal: <==[the]==> cochineal scale",
+        "Longcheng, <==[mongolia:]==> Longcheng, also"
     ]
 }
