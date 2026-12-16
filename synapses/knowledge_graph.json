@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "First",
-        "Tiësto's compilation",
         "United",
         "Post Office",
         "Post",
@@ -99,10 +97,11 @@
         "Cochineal:",
         "cochineal scale",
         "Longcheng,",
-        "Longcheng, also"
+        "Longcheng, also",
+        "Oscar",
+        "Oscar Vai"
     ],
     "edges": [
-        "Peregrine <==[cust]==> (1723–1785): Peregrine",
         "Was <==[also]==> Deputy Chairman",
         "Oppo <==[r9:]==> OPPO Android",
         "Was <==[officially]==> announced China",
@@ -251,6 +250,7 @@
         "She <==[was]==> member the",
         "Elizabeth <==[wicken:]==> Elizabeth Ann",
         "Cochineal: <==[the]==> cochineal scale",
-        "Longcheng, <==[mongolia:]==> Longcheng, also"
+        "Longcheng, <==[mongolia:]==> Longcheng, also",
+        "Oscar <==[kightley:]==> Oscar Vai"
     ]
 }
