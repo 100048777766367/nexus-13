@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Post",
-        "Bay Shore,",
         "Mary",
         "Chua: Mary",
         "Einsiedel",
@@ -99,10 +97,11 @@
         "Oscar",
         "Oscar Vai",
         "Lacour:",
-        "commune the"
+        "commune the",
+        "Jung",
+        "Jung Ha-na,"
     ],
     "edges": [
-        "Oppo <==[r9:]==> OPPO Android",
         "Was <==[officially]==> announced China",
         "Harry <==[crosbie:]==> Harry Crosbie",
         "Known <==[for]==> his",
@@ -251,6 +250,7 @@
         "Cochineal: <==[the]==> cochineal scale",
         "Longcheng, <==[mongolia:]==> Longcheng, also",
         "Oscar <==[kightley:]==> Oscar Vai",
-        "Lacour: <==[lacour]==> commune the"
+        "Lacour: <==[lacour]==> commune the",
+        "Jung <==[ha-na:]==> Jung Ha-na,"
     ]
 }
