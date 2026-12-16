@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "United",
-        "Post Office",
         "Post",
         "Bay Shore,",
         "Mary",
@@ -99,10 +97,11 @@
         "Longcheng,",
         "Longcheng, also",
         "Oscar",
-        "Oscar Vai"
+        "Oscar Vai",
+        "Lacour:",
+        "commune the"
     ],
     "edges": [
-        "Was <==[also]==> Deputy Chairman",
         "Oppo <==[r9:]==> OPPO Android",
         "Was <==[officially]==> announced China",
         "Harry <==[crosbie:]==> Harry Crosbie",
@@ -251,6 +250,7 @@
         "Elizabeth <==[wicken:]==> Elizabeth Ann",
         "Cochineal: <==[the]==> cochineal scale",
         "Longcheng, <==[mongolia:]==> Longcheng, also",
-        "Oscar <==[kightley:]==> Oscar Vai"
+        "Oscar <==[kightley:]==> Oscar Vai",
+        "Lacour: <==[lacour]==> commune the"
     ]
 }
