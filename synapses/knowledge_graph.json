@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Francisco",
-        "Rodríguez (architect):",
         "Became",
         "youngest professor",
         "Stephen",
@@ -99,10 +97,11 @@
         "Valerio",
         "Valeriano Pompeo",
         "Won",
-        "medal the"
+        "medal the",
+        "István",
+        "István Zoltán"
     ],
     "edges": [
-        "Was <==[spanish]==> manufacturing company",
         "Skirden <==[beck:]==> Skirden Beck",
         "Km) <==[long]==> and has",
         "Milana <==[kaiumova:]==> Milana Iliosovna",
@@ -251,6 +250,7 @@
         "State-owned <==[argentine]==> arms manufacturer",
         "The <==[company]==> was gov",
         "Valerio <==[arri:]==> Valeriano Pompeo",
-        "Won <==[bronze]==> medal the"
+        "Won <==[bronze]==> medal the",
+        "István <==[soltész:]==> István Zoltán"
     ]
 }
