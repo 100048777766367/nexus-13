@@ -1,10 +1,5 @@
 {
     "nodes": [
-        "Mary",
-        "Chua: Mary",
-        "Einsiedel",
-        "Einsiedel Dam",
-        "Its",
         "supplies drinking",
         "Brett",
         "Brett Elias",
@@ -99,12 +94,14 @@
         "Lacour:",
         "commune the",
         "Jung",
-        "Jung Ha-na,"
+        "Jung Ha-na,",
+        "Fabricaciones",
+        "Fabricaciones Militares",
+        "State-owned",
+        "arms manufacturer",
+        "was gov"
     ],
     "edges": [
-        "Was <==[officially]==> announced China",
-        "Harry <==[crosbie:]==> Harry Crosbie",
-        "Known <==[for]==> his",
         "Whitaker: <==[thomas]==> Kenneth Whitaker",
         "Auto <==[pilen:]==> Pilen",
         "Was <==[spanish]==> manufacturing company",
@@ -251,6 +248,9 @@
         "Longcheng, <==[mongolia:]==> Longcheng, also",
         "Oscar <==[kightley:]==> Oscar Vai",
         "Lacour: <==[lacour]==> commune the",
-        "Jung <==[ha-na:]==> Jung Ha-na,"
+        "Jung <==[ha-na:]==> Jung Ha-na,",
+        "Fabricaciones <==[militares:]==> Fabricaciones Militares",
+        "State-owned <==[argentine]==> arms manufacturer",
+        "The <==[company]==> was gov"
     ]
 }
