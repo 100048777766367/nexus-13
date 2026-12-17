@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "supplies drinking",
-        "Brett",
-        "Brett Elias",
-        "\"The Quadroons\"",
         "Francisco",
         "Rodríguez (architect):",
         "Became",
@@ -99,11 +95,13 @@
         "Fabricaciones Militares",
         "State-owned",
         "arms manufacturer",
-        "was gov"
+        "was gov",
+        "Valerio",
+        "Valeriano Pompeo",
+        "Won",
+        "medal the"
     ],
     "edges": [
-        "Whitaker: <==[thomas]==> Kenneth Whitaker",
-        "Auto <==[pilen:]==> Pilen",
         "Was <==[spanish]==> manufacturing company",
         "Skirden <==[beck:]==> Skirden Beck",
         "Km) <==[long]==> and has",
@@ -251,6 +249,8 @@
         "Jung <==[ha-na:]==> Jung Ha-na,",
         "Fabricaciones <==[militares:]==> Fabricaciones Militares",
         "State-owned <==[argentine]==> arms manufacturer",
-        "The <==[company]==> was gov"
+        "The <==[company]==> was gov",
+        "Valerio <==[arri:]==> Valeriano Pompeo",
+        "Won <==[bronze]==> medal the"
     ]
 }
