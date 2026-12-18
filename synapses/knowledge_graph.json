@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Karl Kevin",
-        "Libya",
-        "Force: The",
-        "François",
         "François Durand",
         "Lloyds",
         "Act 1998:",
@@ -99,11 +95,13 @@
         "known Hayne",
         "Dog",
         "eleventh album",
-        "July 19,"
+        "July 19,",
+        "Sanga-sanga,",
+        "Kartanegara: Sanga-Sanga",
+        "2023,",
+        "inhabited 20,9"
     ],
     "edges": [
-        "Vanikoro <==[ligata:]==> Vanikoro ligata",
-        "Albania <==[the]==> 2011 World",
         "Joy <==[berry:]==> Joy Berry",
         "Brett <==[gabbert:]==> Brett Gabbert",
         "Played <==[college]==> football for",
@@ -251,6 +249,8 @@
         "Großenhain: <==[großenhain]==> Große Kreisstadt",
         "Was <==[originally]==> known Hayne",
         "Dog <==[the]==> eleventh album",
-        "Was <==[released]==> July 19,"
+        "Was <==[released]==> July 19,",
+        "Sanga-sanga, <==[kutai]==> Kartanegara: Sanga-Sanga",
+        "2023, <==[was]==> inhabited 20,9"
     ]
 }
