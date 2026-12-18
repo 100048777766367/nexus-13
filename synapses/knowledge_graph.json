@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "(chemist): Stephen",
-        "Tsung-Dao Lee,",
-        "Kevin",
         "Karl Kevin",
         "Libya",
         "Force: The",
@@ -99,11 +96,12 @@
         "István Zoltán",
         "Großenhain:",
         "Große Kreisstadt",
-        "known Hayne"
+        "known Hayne",
+        "Dog",
+        "eleventh album",
+        "July 19,"
     ],
     "edges": [
-        "Milana <==[kaiumova:]==> Milana Iliosovna",
-        "She <==[the]==> 2025 Junior",
         "Vanikoro <==[ligata:]==> Vanikoro ligata",
         "Albania <==[the]==> 2011 World",
         "Joy <==[berry:]==> Joy Berry",
@@ -251,6 +249,8 @@
         "Won <==[bronze]==> medal the",
         "István <==[soltész:]==> István Zoltán",
         "Großenhain: <==[großenhain]==> Große Kreisstadt",
-        "Was <==[originally]==> known Hayne"
+        "Was <==[originally]==> known Hayne",
+        "Dog <==[the]==> eleventh album",
+        "Was <==[released]==> July 19,"
     ]
 }
