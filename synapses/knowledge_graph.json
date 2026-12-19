@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Wcmi-fm:",
-        "active rock–formatted",
         "Killenworth:",
         "historic mansion",
         "List",
@@ -99,10 +97,11 @@
         "inhabited 20,9",
         "Legacy (soundtrack):",
         "Skin",
-        "skin tag"
+        "skin tag",
+        "San",
+        "Cañete: San"
     ],
     "edges": [
-        "Played <==[college]==> football for",
         "North <==[koʻolaupoko,]==> Hawaii: Waikāne,",
         "Phra <==[nakhon]==> district: Phra",
         "The <==[central]==> district Bangkok,",
@@ -251,6 +250,7 @@
         "Sanga-sanga, <==[kutai]==> Kartanegara: Sanga-Sanga",
         "2023, <==[was]==> inhabited 20,9",
         "The <==[bourne]==> Legacy (soundtrack):",
-        "Skin <==[tag:]==> skin tag"
+        "Skin <==[tag:]==> skin tag",
+        "San <==[vicente]==> Cañete: San"
     ]
 }
