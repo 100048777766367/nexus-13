@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Lloyds",
-        "Act 1998:",
         "Wcmi-fm:",
         "active rock–formatted",
         "Killenworth:",
@@ -99,10 +97,11 @@
         "Kartanegara: Sanga-Sanga",
         "2023,",
         "inhabited 20,9",
-        "Legacy (soundtrack):"
+        "Legacy (soundtrack):",
+        "Skin",
+        "skin tag"
     ],
     "edges": [
-        "Brett <==[gabbert:]==> Brett Gabbert",
         "Played <==[college]==> football for",
         "North <==[koʻolaupoko,]==> Hawaii: Waikāne,",
         "Phra <==[nakhon]==> district: Phra",
@@ -251,6 +250,7 @@
         "Was <==[released]==> July 19,",
         "Sanga-sanga, <==[kutai]==> Kartanegara: Sanga-Sanga",
         "2023, <==[was]==> inhabited 20,9",
-        "The <==[bourne]==> Legacy (soundtrack):"
+        "The <==[bourne]==> Legacy (soundtrack):",
+        "Skin <==[tag:]==> skin tag"
     ]
 }
