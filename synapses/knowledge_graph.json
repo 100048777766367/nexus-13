@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Killenworth:",
-        "historic mansion",
-        "List",
         "limestone: This",
         "Bernhard",
         "Bernhard Kotynski",
@@ -99,11 +96,12 @@
         "Skin",
         "skin tag",
         "San",
-        "Cañete: San"
+        "Cañete: San",
+        "Ali",
+        "Soufan",
+        "former FBI"
     ],
     "edges": [
-        "North <==[koʻolaupoko,]==> Hawaii: Waikāne,",
-        "Phra <==[nakhon]==> district: Phra",
         "The <==[central]==> district Bangkok,",
         "Lopushne, <==[lanivtsi]==> urban hromada,",
         "After <==[the]==> liquidation the",
@@ -251,6 +249,8 @@
         "2023, <==[was]==> inhabited 20,9",
         "The <==[bourne]==> Legacy (soundtrack):",
         "Skin <==[tag:]==> skin tag",
-        "San <==[vicente]==> Cañete: San"
+        "San <==[vicente]==> Cañete: San",
+        "Ali <==[soufan:]==> Ali",
+        "Soufan <==[lebanese-american]==> former FBI"
     ]
 }
