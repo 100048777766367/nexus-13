@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "limestone: This",
-        "Bernhard",
         "Bernhard Kotynski",
         "Thomas",
         "Thomas Weeding",
@@ -99,10 +97,11 @@
         "Cañete: San",
         "Ali",
         "Soufan",
-        "former FBI"
+        "former FBI",
+        "Mury",
+        "Friburgo): Mury"
     ],
     "edges": [
-        "The <==[central]==> district Bangkok,",
         "Lopushne, <==[lanivtsi]==> urban hromada,",
         "After <==[the]==> liquidation the",
         "Parcoul: <==[parcoul]==> former commune",
@@ -251,6 +250,7 @@
         "Skin <==[tag:]==> skin tag",
         "San <==[vicente]==> Cañete: San",
         "Ali <==[soufan:]==> Ali",
-        "Soufan <==[lebanese-american]==> former FBI"
+        "Soufan <==[lebanese-american]==> former FBI",
+        "Mury <==[(nova]==> Friburgo): Mury"
     ]
 }
