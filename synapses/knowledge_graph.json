@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "(journal): Cancer",
-        "The",
-        "relations: Bilateral",
-        "embassy Kingston,",
         "Birchard",
         "Library Sandusky",
         "Edisto",
@@ -99,11 +95,13 @@
         "Nexus-13:",
         "Tam Giới",
         "Swarthy",
-        "The swarthy"
+        "The swarthy",
+        "Lyndon",
+        "Library: The",
+        "Sixth",
+        "Kansas, Classical"
     ],
     "edges": [
-        "After <==[the]==> liquidation the",
-        "Parcoul: <==[parcoul]==> former commune",
         "January <==[2016,]==> was merged",
         "Aryabhatta <==[research]==> Institute Observational",
         "Veterans <==[committee:]==> The Veterans",
@@ -251,6 +249,8 @@
         "Ali <==[soufan:]==> Ali",
         "Soufan <==[lebanese-american]==> former FBI",
         "Mury <==[(nova]==> Friburgo): Mury",
-        "Swarthy <==[gerbil:]==> The swarthy"
+        "Swarthy <==[gerbil:]==> The swarthy",
+        "Lyndon <==[carnegie]==> Library: The",
+        "Sixth <==[lyndon,]==> Kansas, Classical"
     ]
 }
