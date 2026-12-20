@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Thomas Weeding",
-        "Cancer",
         "(journal): Cancer",
         "The",
         "relations: Bilateral",
@@ -99,10 +97,11 @@
         "Mury",
         "Friburgo): Mury",
         "Nexus-13:",
-        "Tam Giới"
+        "Tam Giới",
+        "Swarthy",
+        "The swarthy"
     ],
     "edges": [
-        "Lopushne, <==[lanivtsi]==> urban hromada,",
         "After <==[the]==> liquidation the",
         "Parcoul: <==[parcoul]==> former commune",
         "January <==[2016,]==> was merged",
@@ -251,6 +250,7 @@
         "San <==[vicente]==> Cañete: San",
         "Ali <==[soufan:]==> Ali",
         "Soufan <==[lebanese-american]==> former FBI",
-        "Mury <==[(nova]==> Friburgo): Mury"
+        "Mury <==[(nova]==> Friburgo): Mury",
+        "Swarthy <==[gerbil:]==> The swarthy"
     ]
 }
