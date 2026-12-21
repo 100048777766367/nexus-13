@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Presbyterian Church:",
-        "Nebtuwi:",
         "ancient Egyptian",
         "Her",
         "translates \"the",
@@ -99,10 +97,11 @@
         "Kansas, Classical",
         "The",
         "Up: The",
-        "June 15,"
+        "June 15,",
+        "Highland",
+        "Historic District"
     ],
     "edges": [
-        "Veterans <==[committee:]==> The Veterans",
         "Avial <==[nv:]==> Avial NV,",
         "Operated <==[charter,]==> passenger, and",
         "Its <==[main]==> base",
@@ -251,6 +250,7 @@
         "Lyndon <==[carnegie]==> Library: The",
         "Sixth <==[lyndon,]==> Kansas, Classical",
         "The <==[warm]==> Up: The",
-        "Was <==[released]==> June 15,"
+        "Was <==[released]==> June 15,",
+        "Highland <==[park]==> Historic District"
     ]
 }
