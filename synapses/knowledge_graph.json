@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Birchard",
-        "Library Sandusky",
-        "Edisto",
         "Presbyterian Church:",
         "Nebtuwi:",
         "ancient Egyptian",
@@ -99,11 +96,12 @@
         "Lyndon",
         "Library: The",
         "Sixth",
-        "Kansas, Classical"
+        "Kansas, Classical",
+        "The",
+        "Up: The",
+        "June 15,"
     ],
     "edges": [
-        "January <==[2016,]==> was merged",
-        "Aryabhatta <==[research]==> Institute Observational",
         "Veterans <==[committee:]==> The Veterans",
         "Avial <==[nv:]==> Avial NV,",
         "Operated <==[charter,]==> passenger, and",
@@ -251,6 +249,8 @@
         "Mury <==[(nova]==> Friburgo): Mury",
         "Swarthy <==[gerbil:]==> The swarthy",
         "Lyndon <==[carnegie]==> Library: The",
-        "Sixth <==[lyndon,]==> Kansas, Classical"
+        "Sixth <==[lyndon,]==> Kansas, Classical",
+        "The <==[warm]==> Up: The",
+        "Was <==[released]==> June 15,"
     ]
 }
