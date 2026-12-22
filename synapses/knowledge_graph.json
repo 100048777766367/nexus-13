@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Investigations",
-        "failures during",
         "Bestune",
         "The Bestune",
         "Kato",
@@ -99,10 +97,11 @@
         "Historic District",
         "Rosa",
         "Rosa 'Sunsprite'",
-        "was derived"
+        "was derived",
+        "Miyoshigaoka",
+        "Miyoshigaoka Station"
     ],
     "edges": [
-        "Its <==[main]==> base",
         "Addressograph: <==[addressograph]==> address labeler",
         "Thor <==[solberg:]==> Thor Solberg",
         "Łupiny, <==[masovian]==> Voivodeship: Łupiny",
@@ -251,6 +250,7 @@
         "Was <==[released]==> June 15,",
         "Highland <==[park]==> Historic District",
         "Rosa <==['sunsprite':]==> Rosa 'Sunsprite'",
-        "The <==[rose]==> was derived"
+        "The <==[rose]==> was derived",
+        "Miyoshigaoka <==[station:]==> Miyoshigaoka Station"
     ]
 }
