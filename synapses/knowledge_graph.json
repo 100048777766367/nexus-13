@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Bestune",
-        "The Bestune",
         "Kato",
         "metro station:",
         "Opened",
@@ -99,10 +97,11 @@
         "Rosa 'Sunsprite'",
         "was derived",
         "Miyoshigaoka",
-        "Miyoshigaoka Station"
+        "Miyoshigaoka Station",
+        "Trịnh",
+        "Trịnh Kiểm"
     ],
     "edges": [
-        "Addressograph: <==[addressograph]==> address labeler",
         "Thor <==[solberg:]==> Thor Solberg",
         "Łupiny, <==[masovian]==> Voivodeship: Łupiny",
         "Muhammad <==[husayn]==> Tabataba'i: Muhammad",
@@ -251,6 +250,7 @@
         "Highland <==[park]==> Historic District",
         "Rosa <==['sunsprite':]==> Rosa 'Sunsprite'",
         "The <==[rose]==> was derived",
-        "Miyoshigaoka <==[station:]==> Miyoshigaoka Station"
+        "Miyoshigaoka <==[station:]==> Miyoshigaoka Station",
+        "Trịnh <==[kiểm:]==> Trịnh Kiểm"
     ]
 }
