@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "ancient Egyptian",
-        "Her",
-        "translates \"the",
         "Investigations",
         "failures during",
         "Bestune",
@@ -99,11 +96,12 @@
         "Up: The",
         "June 15,",
         "Highland",
-        "Historic District"
+        "Historic District",
+        "Rosa",
+        "Rosa 'Sunsprite'",
+        "was derived"
     ],
     "edges": [
-        "Avial <==[nv:]==> Avial NV,",
-        "Operated <==[charter,]==> passenger, and",
         "Its <==[main]==> base",
         "Addressograph: <==[addressograph]==> address labeler",
         "Thor <==[solberg:]==> Thor Solberg",
@@ -251,6 +249,8 @@
         "Sixth <==[lyndon,]==> Kansas, Classical",
         "The <==[warm]==> Up: The",
         "Was <==[released]==> June 15,",
-        "Highland <==[park]==> Historic District"
+        "Highland <==[park]==> Historic District",
+        "Rosa <==['sunsprite':]==> Rosa 'Sunsprite'",
+        "The <==[rose]==> was derived"
     ]
 }
