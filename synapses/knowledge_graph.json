@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Opened",
-        "Hellenic",
         "Ohio",
         "Route 287:",
         "Km)",
@@ -99,10 +97,11 @@
         "Trịnh",
         "Trịnh Kiểm",
         "Johann",
-        "Fehr: Johann"
+        "Fehr: Johann",
+        "Navarre,",
+        "Navarre census-designated"
     ],
     "edges": [
-        "Łupiny, <==[masovian]==> Voivodeship: Łupiny",
         "Muhammad <==[husayn]==> Tabataba'i: Muhammad",
         "Livonia <==[avenue]==> station: The",
         "Pipra <==[block:]==> Pipra Block",
@@ -251,6 +250,7 @@
         "The <==[rose]==> was derived",
         "Miyoshigaoka <==[station:]==> Miyoshigaoka Station",
         "Trịnh <==[kiểm:]==> Trịnh Kiểm",
-        "Johann <==[michael]==> Fehr: Johann"
+        "Johann <==[michael]==> Fehr: Johann",
+        "Navarre, <==[florida:]==> Navarre census-designated"
     ]
 }
