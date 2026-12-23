@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Kato",
-        "metro station:",
         "Opened",
         "Hellenic",
         "Ohio",
@@ -99,10 +97,11 @@
         "Miyoshigaoka",
         "Miyoshigaoka Station",
         "Trịnh",
-        "Trịnh Kiểm"
+        "Trịnh Kiểm",
+        "Johann",
+        "Fehr: Johann"
     ],
     "edges": [
-        "Thor <==[solberg:]==> Thor Solberg",
         "Łupiny, <==[masovian]==> Voivodeship: Łupiny",
         "Muhammad <==[husayn]==> Tabataba'i: Muhammad",
         "Livonia <==[avenue]==> station: The",
@@ -251,6 +250,7 @@
         "Rosa <==['sunsprite':]==> Rosa 'Sunsprite'",
         "The <==[rose]==> was derived",
         "Miyoshigaoka <==[station:]==> Miyoshigaoka Station",
-        "Trịnh <==[kiểm:]==> Trịnh Kiểm"
+        "Trịnh <==[kiểm:]==> Trịnh Kiểm",
+        "Johann <==[michael]==> Fehr: Johann"
     ]
 }
