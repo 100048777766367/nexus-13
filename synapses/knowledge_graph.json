@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Km)",
-        "state highway",
         "American",
         "who has",
         "Madame",
@@ -99,10 +97,11 @@
         "Navarre,",
         "Navarre census-designated",
         "Chansons",
-        "Chansons madécasses"
+        "Chansons madécasses",
+        "Ogle-tr-122:",
+        "binary stellar"
     ],
     "edges": [
-        "Livonia <==[avenue]==> station: The",
         "Pipra <==[block:]==> Pipra Block",
         "Stiles <==[was]==> American politician",
         "Served <==[mayor]==> Denver, Colorado",
@@ -251,6 +250,7 @@
         "Trịnh <==[kiểm:]==> Trịnh Kiểm",
         "Johann <==[michael]==> Fehr: Johann",
         "Navarre, <==[florida:]==> Navarre census-designated",
-        "Chansons <==[madécasses:]==> Chansons madécasses"
+        "Chansons <==[madécasses:]==> Chansons madécasses",
+        "Ogle-tr-122: <==[ogle-tr-122]==> binary stellar"
     ]
 }
