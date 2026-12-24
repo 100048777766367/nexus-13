@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "American",
-        "who has",
         "Madame",
         "(1954 film):",
         "Fiskars,",
@@ -99,10 +97,11 @@
         "Chansons",
         "Chansons madécasses",
         "Ogle-tr-122:",
-        "binary stellar"
+        "binary stellar",
+        "Machine",
+        "machine taper"
     ],
     "edges": [
-        "Pipra <==[block:]==> Pipra Block",
         "Stiles <==[was]==> American politician",
         "Served <==[mayor]==> Denver, Colorado",
         "Lucy <==[chase]==> and Sarah",
@@ -251,6 +250,7 @@
         "Johann <==[michael]==> Fehr: Johann",
         "Navarre, <==[florida:]==> Navarre census-designated",
         "Chansons <==[madécasses:]==> Chansons madécasses",
-        "Ogle-tr-122: <==[ogle-tr-122]==> binary stellar"
+        "Ogle-tr-122: <==[ogle-tr-122]==> binary stellar",
+        "Machine <==[taper:]==> machine taper"
     ]
 }
