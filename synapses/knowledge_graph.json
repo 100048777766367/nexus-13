@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Plestiodon",
-        "Plestiodon copei,",
-        "Two-level",
         "Two-level utilitarianism",
         "Znf703:",
         "gene which",
@@ -99,11 +96,12 @@
         "the BBC:",
         "between 1968",
         "Acheilognathus",
-        "Acheilognathus yamatsutae"
+        "Acheilognathus yamatsutae",
+        "Slay:",
+        "Alton Davis",
+        "star United"
     ],
     "edges": [
-        "Hyperbaric <==[stretcher:]==> hyperbaric stretcher",
-        "Sports <==[active]==> Sports Active",
         "Was <==[released]==> November 16,",
         "Zegris <==[(butterfly):]==> Zegris Palearctic",
         "This <==[genus]==> was erected",
@@ -251,6 +249,8 @@
         "Machine <==[taper:]==> machine taper",
         "Free <==[live]==> the BBC:",
         "Was <==[recorded]==> between 1968",
-        "Acheilognathus <==[yamatsutae:]==> Acheilognathus yamatsutae"
+        "Acheilognathus <==[yamatsutae:]==> Acheilognathus yamatsutae",
+        "Slay: <==[general]==> Alton Davis",
+        "Was <==[four]==> star United"
     ]
 }
