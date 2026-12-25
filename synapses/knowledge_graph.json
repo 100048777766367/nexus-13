@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Two-level utilitarianism",
-        "Znf703:",
         "gene which",
         "Znf703",
         "within the",
@@ -99,10 +97,11 @@
         "Acheilognathus yamatsutae",
         "Slay:",
         "Alton Davis",
-        "star United"
+        "star United",
+        "Oker,",
+        "Oker hamlet"
     ],
     "edges": [
-        "Was <==[released]==> November 16,",
         "Zegris <==[(butterfly):]==> Zegris Palearctic",
         "This <==[genus]==> was erected",
         "Kelly <==[graves:]==> Kelly Lee",
@@ -251,6 +250,7 @@
         "Was <==[recorded]==> between 1968",
         "Acheilognathus <==[yamatsutae:]==> Acheilognathus yamatsutae",
         "Slay: <==[general]==> Alton Davis",
-        "Was <==[four]==> star United"
+        "Was <==[four]==> star United",
+        "Oker, <==[derbyshire:]==> Oker hamlet"
     ]
 }
