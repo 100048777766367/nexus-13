@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "gene which",
-        "Znf703",
-        "within the",
         "Frederick",
         "Frederick Carder",
         "Eddie",
@@ -99,12 +96,12 @@
         "Alton Davis",
         "star United",
         "Oker,",
-        "Oker hamlet"
+        "Oker hamlet",
+        "Stearns",
+        "historic structure",
+        "local merchan"
     ],
     "edges": [
-        "Zegris <==[(butterfly):]==> Zegris Palearctic",
-        "This <==[genus]==> was erected",
-        "Kelly <==[graves:]==> Kelly Lee",
         "Previously, <==[graves]==> was the",
         "Nexus-13: <==[thập]==> Tam Giới",
         "Charles <==[emeny:]==> Charles Emeny",
@@ -251,6 +248,9 @@
         "Acheilognathus <==[yamatsutae:]==> Acheilognathus yamatsutae",
         "Slay: <==[general]==> Alton Davis",
         "Was <==[four]==> star United",
-        "Oker, <==[derbyshire:]==> Oker hamlet"
+        "Oker, <==[derbyshire:]==> Oker hamlet",
+        "Stearns <==[house:]==> The",
+        "Stearns <==[house]==> historic structure",
+        "Stearns <==[was]==> local merchan"
     ]
 }
