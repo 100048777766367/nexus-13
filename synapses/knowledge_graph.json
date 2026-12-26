@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Frederick",
-        "Frederick Carder",
         "Eddie",
         "Diamond John",
         "Was",
@@ -99,10 +97,11 @@
         "Oker hamlet",
         "Stearns",
         "historic structure",
-        "local merchan"
+        "local merchan",
+        "Stoyan",
+        "Stoyan Georgiev"
     ],
     "edges": [
-        "Previously, <==[graves]==> was the",
         "Nexus-13: <==[thập]==> Tam Giới",
         "Charles <==[emeny:]==> Charles Emeny",
         "Calomeria <==[amaranthoides:]==> Calomeria amaranthoides,",
@@ -251,6 +250,7 @@
         "Oker, <==[derbyshire:]==> Oker hamlet",
         "Stearns <==[house:]==> The",
         "Stearns <==[house]==> historic structure",
-        "Stearns <==[was]==> local merchan"
+        "Stearns <==[was]==> local merchan",
+        "Stoyan <==[georgiev:]==> Stoyan Georgiev"
     ]
 }
