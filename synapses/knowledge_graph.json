@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Eddie",
-        "Diamond John",
         "Was",
         "home fiel",
         "Santa",
@@ -99,10 +97,11 @@
         "historic structure",
         "local merchan",
         "Stoyan",
-        "Stoyan Georgiev"
+        "Stoyan Georgiev",
+        "Vampirates:",
+        "Night: Vampirates:"
     ],
     "edges": [
-        "Nexus-13: <==[thập]==> Tam Giới",
         "Charles <==[emeny:]==> Charles Emeny",
         "Calomeria <==[amaranthoides:]==> Calomeria amaranthoides,",
         "Euroschinus <==[falcatus:]==> Euroschinus falcatus",
@@ -251,6 +250,7 @@
         "Stearns <==[house:]==> The",
         "Stearns <==[house]==> historic structure",
         "Stearns <==[was]==> local merchan",
-        "Stoyan <==[georgiev:]==> Stoyan Georgiev"
+        "Stoyan <==[georgiev:]==> Stoyan Georgiev",
+        "Vampirates: <==[empire]==> Night: Vampirates:"
     ]
 }
