@@ -1,6 +1,5 @@
 {
     "nodes": [
-        "(district São",
         "Newmarket",
         "Raid Shelter:",
         "Adelina",
@@ -99,10 +98,10 @@
         "Night: Vampirates:",
         "Shirman",
         "The Shirman",
-        "located Voroshilov"
+        "located Voroshilov",
+        "(1991 film):"
     ],
     "edges": [
-        "Euroschinus <==[falcatus:]==> Euroschinus falcatus",
         "Love <==[letters]==> (1917 film):",
         "Feldgeschütz <==[ord]==> 1871: The",
         "Feldgeschütz <==[ord]==> 1871 19th-century",
@@ -251,6 +250,7 @@
         "Stoyan <==[georgiev:]==> Stoyan Georgiev",
         "Vampirates: <==[empire]==> Night: Vampirates:",
         "Shirman <==[house:]==> The Shirman",
-        "The <==[house]==> located Voroshilov"
+        "The <==[house]==> located Voroshilov",
+        "The <==[haunted]==> (1991 film):"
     ]
 }
