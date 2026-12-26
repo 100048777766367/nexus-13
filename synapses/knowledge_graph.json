@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Was",
-        "home fiel",
-        "Santa",
         "(district São",
         "Newmarket",
         "Raid Shelter:",
@@ -99,11 +96,12 @@
         "Stoyan",
         "Stoyan Georgiev",
         "Vampirates:",
-        "Night: Vampirates:"
+        "Night: Vampirates:",
+        "Shirman",
+        "The Shirman",
+        "located Voroshilov"
     ],
     "edges": [
-        "Charles <==[emeny:]==> Charles Emeny",
-        "Calomeria <==[amaranthoides:]==> Calomeria amaranthoides,",
         "Euroschinus <==[falcatus:]==> Euroschinus falcatus",
         "Love <==[letters]==> (1917 film):",
         "Feldgeschütz <==[ord]==> 1871: The",
@@ -251,6 +249,8 @@
         "Stearns <==[house]==> historic structure",
         "Stearns <==[was]==> local merchan",
         "Stoyan <==[georgiev:]==> Stoyan Georgiev",
-        "Vampirates: <==[empire]==> Night: Vampirates:"
+        "Vampirates: <==[empire]==> Night: Vampirates:",
+        "Shirman <==[house:]==> The Shirman",
+        "The <==[house]==> located Voroshilov"
     ]
 }
