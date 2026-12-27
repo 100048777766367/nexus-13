@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Newmarket",
-        "Raid Shelter:",
         "Adelina",
         "Adelina Fominykh",
         "She",
@@ -99,10 +97,11 @@
         "Shirman",
         "The Shirman",
         "located Voroshilov",
-        "(1991 film):"
+        "(1991 film):",
+        "Thomas",
+        "Colledge: Thomas"
     ],
     "edges": [
-        "Love <==[letters]==> (1917 film):",
         "Feldgeschütz <==[ord]==> 1871: The",
         "Feldgeschütz <==[ord]==> 1871 19th-century",
         "The <==[dutch]==> version was",
@@ -251,6 +250,7 @@
         "Vampirates: <==[empire]==> Night: Vampirates:",
         "Shirman <==[house:]==> The Shirman",
         "The <==[house]==> located Voroshilov",
-        "The <==[haunted]==> (1991 film):"
+        "The <==[haunted]==> (1991 film):",
+        "Thomas <==[richardson]==> Colledge: Thomas"
     ]
 }
