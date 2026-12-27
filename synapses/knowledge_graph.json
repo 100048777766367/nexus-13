@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "member the",
-        "Elizabeth",
         "Elizabeth Ann",
         "Cochineal:",
         "cochineal scale",
@@ -99,10 +97,11 @@
         "Colledge: Thomas",
         "Luke's",
         "Church (Washington,",
-        "Church historic"
+        "Church historic",
+        "Vini",
+        "Vini, Vin"
     ],
     "edges": [
-        "The <==[dutch]==> version was",
         "Choma <==[district:]==> Choma District",
         "The <==[capital]==> lies Choma",
         "The <==[2022]==> Zambian",
@@ -251,6 +250,7 @@
         "The <==[haunted]==> (1991 film):",
         "Thomas <==[richardson]==> Colledge: Thomas",
         "Luke's <==[episcopal]==> Church (Washington,",
-        "Luke's <==[episcopal]==> Church historic"
+        "Luke's <==[episcopal]==> Church historic",
+        "Vini <==[(letter):]==> Vini, Vin"
     ]
 }
