@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Adelina",
-        "Adelina Fominykh",
-        "She",
         "member the",
         "Elizabeth",
         "Elizabeth Ann",
@@ -99,11 +96,12 @@
         "located Voroshilov",
         "(1991 film):",
         "Thomas",
-        "Colledge: Thomas"
+        "Colledge: Thomas",
+        "Luke's",
+        "Church (Washington,",
+        "Church historic"
     ],
     "edges": [
-        "Feldgeschütz <==[ord]==> 1871: The",
-        "Feldgeschütz <==[ord]==> 1871 19th-century",
         "The <==[dutch]==> version was",
         "Choma <==[district:]==> Choma District",
         "The <==[capital]==> lies Choma",
@@ -251,6 +249,8 @@
         "Shirman <==[house:]==> The Shirman",
         "The <==[house]==> located Voroshilov",
         "The <==[haunted]==> (1991 film):",
-        "Thomas <==[richardson]==> Colledge: Thomas"
+        "Thomas <==[richardson]==> Colledge: Thomas",
+        "Luke's <==[episcopal]==> Church (Washington,",
+        "Luke's <==[episcopal]==> Church historic"
     ]
 }
