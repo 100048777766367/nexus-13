@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Elizabeth Ann",
-        "Cochineal:",
-        "cochineal scale",
-        "Longcheng,",
         "Longcheng, also",
         "Oscar",
         "Oscar Vai",
@@ -99,11 +95,13 @@
         "Church (Washington,",
         "Church historic",
         "Vini",
-        "Vini, Vin"
+        "Vini, Vin",
+        "Temple",
+        "Temple thriller",
+        "Like",
+        "other"
     ],
     "edges": [
-        "Choma <==[district:]==> Choma District",
-        "The <==[capital]==> lies Choma",
         "The <==[2022]==> Zambian",
         "Hiroshi <==[kisanuki:]==> Hiroshi Kisanuki",
         "Loreen <==[(song):]==> \"Loreen\" 1986",
@@ -251,6 +249,8 @@
         "Thomas <==[richardson]==> Colledge: Thomas",
         "Luke's <==[episcopal]==> Church (Washington,",
         "Luke's <==[episcopal]==> Church historic",
-        "Vini <==[(letter):]==> Vini, Vin"
+        "Vini <==[(letter):]==> Vini, Vin",
+        "Temple <==[(novel):]==> Temple thriller",
+        "Like <==[reilly's]==> other"
     ]
 }
