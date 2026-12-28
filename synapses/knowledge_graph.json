@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Longcheng, also",
-        "Oscar",
-        "Oscar Vai",
-        "Lacour:",
         "commune the",
         "Jung",
         "Jung Ha-na,",
@@ -99,11 +95,13 @@
         "Temple",
         "Temple thriller",
         "Like",
-        "other"
+        "other",
+        "Benatae:",
+        "Municipality located",
+        "According",
+        "INE figures,"
     ],
     "edges": [
-        "The <==[2022]==> Zambian",
-        "Hiroshi <==[kisanuki:]==> Hiroshi Kisanuki",
         "Loreen <==[(song):]==> \"Loreen\" 1986",
         "Was <==[written]==> Frank Peterson,",
         "Hammervatnet: <==[hammervatnet]==> lake Levanger",
@@ -251,6 +249,8 @@
         "Luke's <==[episcopal]==> Church historic",
         "Vini <==[(letter):]==> Vini, Vin",
         "Temple <==[(novel):]==> Temple thriller",
-        "Like <==[reilly's]==> other"
+        "Like <==[reilly's]==> other",
+        "Benatae: <==[benatae]==> Municipality located",
+        "According <==[2024]==> INE figures,"
     ]
 }
