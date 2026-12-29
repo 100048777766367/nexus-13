@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Jung",
-        "Jung Ha-na,",
         "Fabricaciones",
         "Fabricaciones Militares",
         "State-owned",
@@ -99,10 +97,11 @@
         "Municipality located",
         "According",
         "INE figures,",
-        "Punker: The"
+        "Punker: The",
+        "Katina",
+        "Katina Paxinou"
     ],
     "edges": [
-        "Was <==[written]==> Frank Peterson,",
         "Hammervatnet: <==[hammervatnet]==> lake Levanger",
         "Matteo <==[aicardi:]==> Matteo Aicardi",
         "Won <==[the]==> world title",
@@ -251,6 +250,7 @@
         "Like <==[reilly's]==> other",
         "Benatae: <==[benatae]==> Municipality located",
         "According <==[2024]==> INE figures,",
-        "The <==[little]==> Punker: The"
+        "The <==[little]==> Punker: The",
+        "Katina <==[paxinou:]==> Katina Paxinou"
     ]
 }
