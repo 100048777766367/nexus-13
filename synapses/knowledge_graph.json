@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Fabricaciones",
-        "Fabricaciones Militares",
-        "State-owned",
         "arms manufacturer",
         "was gov",
         "Valerio",
@@ -99,11 +96,12 @@
         "INE figures,",
         "Punker: The",
         "Katina",
-        "Katina Paxinou"
+        "Katina Paxinou",
+        "From",
+        "Now You",
+        "released April"
     ],
     "edges": [
-        "Hammervatnet: <==[hammervatnet]==> lake Levanger",
-        "Matteo <==[aicardi:]==> Matteo Aicardi",
         "Won <==[the]==> world title",
         "Appias <==[nero:]==> Appias nero,",
         "The <==[species]==> occurs from",
@@ -251,6 +249,8 @@
         "Benatae: <==[benatae]==> Municipality located",
         "According <==[2024]==> INE figures,",
         "The <==[little]==> Punker: The",
-        "Katina <==[paxinou:]==> Katina Paxinou"
+        "Katina <==[paxinou:]==> Katina Paxinou",
+        "From <==[here]==> Now You",
+        "The <==[was]==> released April"
     ]
 }
