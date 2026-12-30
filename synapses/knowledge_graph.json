@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Valerio",
-        "Valeriano Pompeo",
         "Won",
         "medal the",
         "István",
@@ -99,10 +97,11 @@
         "Now You",
         "released April",
         "Canton",
-        "The canton"
+        "The canton",
+        "Dirty",
+        "(album): Dirty"
     ],
     "edges": [
-        "Appias <==[nero:]==> Appias nero,",
         "The <==[species]==> occurs from",
         "Thuli–manyange <==[dam:]==> Thuli–Manyange (Elliot)",
         "Tukojirao <==[holkar]==> III: Maharajadhiraj",
@@ -251,6 +250,7 @@
         "Katina <==[paxinou:]==> Katina Paxinou",
         "From <==[here]==> Now You",
         "The <==[was]==> released April",
-        "Canton <==[malaucène:]==> The canton"
+        "Canton <==[malaucène:]==> The canton",
+        "Dirty <==[vegas]==> (album): Dirty"
     ]
 }
