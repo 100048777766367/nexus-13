@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "arms manufacturer",
-        "was gov",
         "Valerio",
         "Valeriano Pompeo",
         "Won",
@@ -99,10 +97,11 @@
         "Katina Paxinou",
         "From",
         "Now You",
-        "released April"
+        "released April",
+        "Canton",
+        "The canton"
     ],
     "edges": [
-        "Won <==[the]==> world title",
         "Appias <==[nero:]==> Appias nero,",
         "The <==[species]==> occurs from",
         "Thuli–manyange <==[dam:]==> Thuli–Manyange (Elliot)",
@@ -251,6 +250,7 @@
         "The <==[little]==> Punker: The",
         "Katina <==[paxinou:]==> Katina Paxinou",
         "From <==[here]==> Now You",
-        "The <==[was]==> released April"
+        "The <==[was]==> released April",
+        "Canton <==[malaucène:]==> The canton"
     ]
 }
