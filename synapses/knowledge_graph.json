@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Won",
-        "medal the",
-        "István",
         "István Zoltán",
         "Großenhain:",
         "Große Kreisstadt",
@@ -99,11 +96,12 @@
         "Canton",
         "The canton",
         "Dirty",
-        "(album): Dirty"
+        "(album): Dirty",
+        "Heralds",
+        "Township, White",
+        "census, its"
     ],
     "edges": [
-        "The <==[species]==> occurs from",
-        "Thuli–manyange <==[dam:]==> Thuli–Manyange (Elliot)",
         "Tukojirao <==[holkar]==> III: Maharajadhiraj",
         "Dobrujan <==[arabs:]==> Dobrujan Arabs",
         "They <==[settled]==> Dobruja",
@@ -251,6 +249,8 @@
         "From <==[here]==> Now You",
         "The <==[was]==> released April",
         "Canton <==[malaucène:]==> The canton",
-        "Dirty <==[vegas]==> (album): Dirty"
+        "Dirty <==[vegas]==> (album): Dirty",
+        "Heralds <==[prairie]==> Township, White",
+        "The <==[2010]==> census, its"
     ]
 }
