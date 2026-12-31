@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "István Zoltán",
-        "Großenhain:",
         "Große Kreisstadt",
         "known Hayne",
         "Dog",
@@ -99,10 +97,11 @@
         "(album): Dirty",
         "Heralds",
         "Township, White",
-        "census, its"
+        "census, its",
+        "National",
+        "Technology, Andhra"
     ],
     "edges": [
-        "Tukojirao <==[holkar]==> III: Maharajadhiraj",
         "Dobrujan <==[arabs:]==> Dobrujan Arabs",
         "They <==[settled]==> Dobruja",
         "Shlomo <==[goldman:]==> Shlomo Goldman,",
@@ -251,6 +250,7 @@
         "Canton <==[malaucène:]==> The canton",
         "Dirty <==[vegas]==> (album): Dirty",
         "Heralds <==[prairie]==> Township, White",
-        "The <==[2010]==> census, its"
+        "The <==[2010]==> census, its",
+        "National <==[institute]==> Technology, Andhra"
     ]
 }
