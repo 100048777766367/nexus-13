@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Große Kreisstadt",
-        "known Hayne",
-        "Dog",
         "eleventh album",
         "July 19,",
         "Sanga-sanga,",
@@ -99,11 +96,12 @@
         "Township, White",
         "census, its",
         "National",
-        "Technology, Andhra"
+        "Technology, Andhra",
+        "Pattani",
+        "Club Thai",
+        "currently play"
     ],
     "edges": [
-        "Dobrujan <==[arabs:]==> Dobrujan Arabs",
-        "They <==[settled]==> Dobruja",
         "Shlomo <==[goldman:]==> Shlomo Goldman,",
         "Was <==[the]==> Grand Rabbi",
         "South <==[central]==> China: South",
@@ -251,6 +249,8 @@
         "Dirty <==[vegas]==> (album): Dirty",
         "Heralds <==[prairie]==> Township, White",
         "The <==[2010]==> census, its",
-        "National <==[institute]==> Technology, Andhra"
+        "National <==[institute]==> Technology, Andhra",
+        "Pattani <==[football]==> Club Thai",
+        "The <==[club]==> currently play"
     ]
 }
