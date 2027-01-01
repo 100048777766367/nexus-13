@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "inhabited 20,9",
-        "Legacy (soundtrack):",
         "Skin",
         "skin tag",
         "San",
@@ -99,10 +97,11 @@
         "Listening: Are",
         "Listening? (film),",
         "Rogówek,",
-        "County: Rogówek"
+        "County: Rogówek",
+        "Andrew",
+        "Soo-jung: Andrew"
     ],
     "edges": [
-        "Guioa <==[semiglauca:]==> Guioa semiglauca,",
         "Justin <==[mathieu:]==> Justin Mathieu",
         "Martin <==[mølster:]==> Martin Mølster",
         "Hornnes <==[(village):]==> Hornnes village",
@@ -251,6 +250,7 @@
         "The <==[club]==> currently play",
         "Are <==[you]==> Listening: Are",
         "Are <==[you]==> Listening? (film),",
-        "Rogówek, <==[kłodzko]==> County: Rogówek"
+        "Rogówek, <==[kłodzko]==> County: Rogówek",
+        "Andrew <==[yeom]==> Soo-jung: Andrew"
     ]
 }
