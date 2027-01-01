@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Kartanegara: Sanga-Sanga",
-        "2023,",
         "inhabited 20,9",
         "Legacy (soundtrack):",
         "Skin",
@@ -99,10 +97,11 @@
         "currently play",
         "Are",
         "Listening: Are",
-        "Listening? (film),"
+        "Listening? (film),",
+        "Rogówek,",
+        "County: Rogówek"
     ],
     "edges": [
-        "South <==[central]==> China: South",
         "Guioa <==[semiglauca:]==> Guioa semiglauca,",
         "Justin <==[mathieu:]==> Justin Mathieu",
         "Martin <==[mølster:]==> Martin Mølster",
@@ -251,6 +250,7 @@
         "Pattani <==[football]==> Club Thai",
         "The <==[club]==> currently play",
         "Are <==[you]==> Listening: Are",
-        "Are <==[you]==> Listening? (film),"
+        "Are <==[you]==> Listening? (film),",
+        "Rogówek, <==[kłodzko]==> County: Rogówek"
     ]
 }
