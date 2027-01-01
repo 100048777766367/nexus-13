@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "eleventh album",
-        "July 19,",
-        "Sanga-sanga,",
         "Kartanegara: Sanga-Sanga",
         "2023,",
         "inhabited 20,9",
@@ -99,11 +96,12 @@
         "Technology, Andhra",
         "Pattani",
         "Club Thai",
-        "currently play"
+        "currently play",
+        "Are",
+        "Listening: Are",
+        "Listening? (film),"
     ],
     "edges": [
-        "Shlomo <==[goldman:]==> Shlomo Goldman,",
-        "Was <==[the]==> Grand Rabbi",
         "South <==[central]==> China: South",
         "Guioa <==[semiglauca:]==> Guioa semiglauca,",
         "Justin <==[mathieu:]==> Justin Mathieu",
@@ -251,6 +249,8 @@
         "The <==[2010]==> census, its",
         "National <==[institute]==> Technology, Andhra",
         "Pattani <==[football]==> Club Thai",
-        "The <==[club]==> currently play"
+        "The <==[club]==> currently play",
+        "Are <==[you]==> Listening: Are",
+        "Are <==[you]==> Listening? (film),"
     ]
 }
