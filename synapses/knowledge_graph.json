@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Ali",
-        "Soufan",
-        "former FBI",
-        "Mury",
         "Friburgo): Mury",
         "Nexus-13:",
         "Tam Giới",
@@ -99,11 +95,13 @@
         "Gerhard",
         "Gerhard Gruber",
         "Accompanist",
-        "silent films,"
+        "silent films,",
+        "Château",
+        "The Château",
+        "Located",
+        "commune Saint-Rémy-de"
     ],
     "edges": [
-        "Hornnes <==[(village):]==> Hornnes village",
-        "The <==[village]==> located within",
         "Pygarctia <==[abdominalis:]==> Pygarctia abdominalis,",
         "Vandzene: <==[vandzene]==> village Vandzene",
         "The <==[community's]==> elevatio",
@@ -251,6 +249,8 @@
         "Rogówek, <==[kłodzko]==> County: Rogówek",
         "Andrew <==[yeom]==> Soo-jung: Andrew",
         "Gerhard <==[gruber:]==> Gerhard Gruber",
-        "Accompanist <==[for]==> silent films,"
+        "Accompanist <==[for]==> silent films,",
+        "Château <==[rocher:]==> The Château",
+        "Located <==[the]==> commune Saint-Rémy-de"
     ]
 }

@@ -1,7 +1,7 @@
 {
     "guardian": "100048777766367/nexus-13",
     "target": "100048777766367/motor",
-    "epoch": 220,
-    "decision": 0.581,
+    "epoch": 221,
+    "decision": 0.5803,
     "status": "Protected_By_Nexus13"
 }
