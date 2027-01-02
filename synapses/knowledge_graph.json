@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Skin",
-        "skin tag",
-        "San",
-        "Cañete: San",
         "Ali",
         "Soufan",
         "former FBI",
@@ -99,11 +95,13 @@
         "Rogówek,",
         "County: Rogówek",
         "Andrew",
-        "Soo-jung: Andrew"
+        "Soo-jung: Andrew",
+        "Gerhard",
+        "Gerhard Gruber",
+        "Accompanist",
+        "silent films,"
     ],
     "edges": [
-        "Justin <==[mathieu:]==> Justin Mathieu",
-        "Martin <==[mølster:]==> Martin Mølster",
         "Hornnes <==[(village):]==> Hornnes village",
         "The <==[village]==> located within",
         "Pygarctia <==[abdominalis:]==> Pygarctia abdominalis,",
@@ -251,6 +249,8 @@
         "Are <==[you]==> Listening: Are",
         "Are <==[you]==> Listening? (film),",
         "Rogówek, <==[kłodzko]==> County: Rogówek",
-        "Andrew <==[yeom]==> Soo-jung: Andrew"
+        "Andrew <==[yeom]==> Soo-jung: Andrew",
+        "Gerhard <==[gruber:]==> Gerhard Gruber",
+        "Accompanist <==[for]==> silent films,"
     ]
 }
