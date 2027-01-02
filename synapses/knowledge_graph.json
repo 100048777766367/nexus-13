@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Friburgo): Mury",
-        "Nexus-13:",
         "Tam Giới",
         "Swarthy",
         "The swarthy",
@@ -99,10 +97,11 @@
         "Château",
         "The Château",
         "Located",
-        "commune Saint-Rémy-de"
+        "commune Saint-Rémy-de",
+        "Sowerby",
+        "Town Hall:"
     ],
     "edges": [
-        "Pygarctia <==[abdominalis:]==> Pygarctia abdominalis,",
         "Vandzene: <==[vandzene]==> village Vandzene",
         "The <==[community's]==> elevatio",
         "Vulvar <==[intraepithelial]==> neoplasia: Vulvar",
@@ -251,6 +250,7 @@
         "Gerhard <==[gruber:]==> Gerhard Gruber",
         "Accompanist <==[for]==> silent films,",
         "Château <==[rocher:]==> The Château",
-        "Located <==[the]==> commune Saint-Rémy-de"
+        "Located <==[the]==> commune Saint-Rémy-de",
+        "Sowerby <==[bridge]==> Town Hall:"
     ]
 }
